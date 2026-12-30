@@ -1,0 +1,83 @@
+{
+ "AVATARVIVO": {
+  "Boton": {
+   "usar": "Usar como avatar en mi video (clic derecho: opciones)",
+   "volver": "Volver a mi cámara normal",
+   "cargando": "Preparando el avatar... (clic para cancelar)"
+  },
+  "Ajuste": {
+   "activo": {
+    "Nombre": "Usar el avatar en este navegador",
+    "Ayuda": "Activalo solo en la PC del DM, donde corre el servicio del avatar. Agrega el botón al menú de los tokens."
+   },
+   "puerto": {
+    "Nombre": "Puerto del servicio",
+    "Ayuda": "Tiene que coincidir con el del servicio. Dejalo en 47800 salvo que lo hayas cambiado."
+   }
+  },
+  "Panel": {
+   "Titulo": "Avatar en vivo",
+   "Abrir": "Abrir panel",
+   "Ayuda": "Vincular este navegador con el servicio y ver el estado.",
+   "Habilitar": "Primero activá \"Usar el avatar en este navegador\" y guardá los ajustes.",
+   "Vincular": "Vincular con el servicio",
+   "Esperando": "Apretá P en la ventana del servicio...",
+   "Reintentar": "Conectar",
+   "Imagen": "Elegir otra imagen",
+   "Original": "Volver al retrato del actor",
+   "Movimiento": "Movimiento",
+   "Cabeza": "Cabeza",
+   "Boca": "Boca y gestos",
+   "Calibrar": "Recalibrar",
+   "CalibrarAyuda": "Mirá de frente a la cámara, con la boca cerrada, un segundo."
+  },
+  "Situacion": {
+   "apagado": "Todavía no se conectó con el servicio del avatar. Hacé clic para conectar; si Chrome pregunta, elegí Permitir.",
+   "conectando": "Conectando con el servicio del avatar... Si Chrome pregunta, elegí Permitir.",
+   "conectado": "Conectado con el servicio",
+   "sin-servicio": "El programa Avatar en vivo no está abierto en esta PC. Abrilo; se conecta solo. Si no lo tenés, instalalo primero.",
+   "sin-respuesta": "Falta el permiso de Chrome para hablar con esta PC. Hacé clic de nuevo y elegí Permitir.",
+   "clave": "El servicio no reconoce este navegador. Hay que vincularlo de nuevo.",
+   "permiso": "Falta vincular este navegador con el servicio.",
+   "bloqueado": "Chrome tiene bloqueado el acceso a esta PC. Tocá el ícono a la izquierda de la dirección y permití el acceso a aplicaciones del dispositivo.",
+   "version": "El módulo y el servicio son de versiones distintas."
+  },
+  "Estado": {
+   "normal": "Cámara normal",
+   "elegirCamara": "Elegí tu cámara en la ventana del servicio.",
+   "sinCamara": "El servicio no puede abrir la webcam. ¿La está usando otro programa?",
+   "sinVirtual": "OBS Virtual Camera no está disponible. Instalá OBS Studio o, si ya lo tenés, apagá su cámara virtual.",
+   "sinCara": "no veo tu cara",
+   "calibrando": "calibrando, mirá de frente"
+  },
+  "Aviso": {
+   "corte": "Se cerró el servicio del avatar. Se vuelve a conectar solo cuando lo abras.",
+   "otraImagen": "{nombre}: la primera imagen no sirvió, usé la siguiente disponible.",
+   "aprobar": "En la ventana del avatar, fijate que la dirección sea la de tu Foundry y apretá P.",
+   "vinculado": "Listo, este navegador quedó vinculado."
+  },
+  "Error": {
+   "clave": "El servicio del avatar no reconoce este navegador. Abrí el panel y vinculalo de nuevo.",
+   "vincularCerrado": "El servicio está cerrado, por eso no se pudo vincular. Abrí el programa Avatar en vivo, esperá la ventana con tu cámara y tocá Vincular de nuevo.",
+   "sinAprobar": "No se aprobó el pedido en la ventana del servicio.",
+   "sin_cara": "{nombre}: no encontré una cara en sus imágenes. Dejé el video como estaba. Con clic derecho en el botón podés elegir otra.",
+   "sin_cara_descarga": "{nombre}: el retrato está en otro sitio que no deja usarlo y en la otra imagen no encontré una cara. Con clic derecho en el botón podés elegir una imagen de tu servidor.",
+   "sin_imagen": "{nombre}: no tiene una imagen que se pueda usar.",
+   "descarga": "{nombre}: no pude leer la imagen; está en otro sitio que no deja usarla, o ya no existe. Con clic derecho en el botón podés elegir otra.",
+   "imagen_formato": "{nombre}: el formato de la imagen no sirve. Usá PNG, JPG o WebP.",
+   "imagen_grande": "{nombre}: la imagen es demasiado grande.",
+   "imagen_chica": "{nombre}: la imagen es demasiado chica.",
+   "desconectado": "Se cortó la conexión con el servicio del avatar.",
+   "demora": "{nombre}: el servicio tardó demasiado en responder.",
+   "interno": "{nombre}: el servicio no pudo preparar el avatar.",
+   "ninguno": "Todavía no usaste ningún avatar. Elegí uno con el botón de las máscaras de un token.",
+   "actor_borrado": "{nombre}: ese personaje ya no existe en el mundo. Elegí otro desde un token."
+  },
+  "Control": {
+   "mostrar": "Mostrar avatar: {nombre}",
+   "volver": "Volver a mi cámara (ahora: {nombre})",
+   "ninguno": "Avatar: primero elegí un personaje desde su token",
+   "cargando": "Preparando el avatar... (clic para cancelar)"
+  }
+ }
+}

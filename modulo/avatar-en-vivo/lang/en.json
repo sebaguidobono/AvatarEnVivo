@@ -1,0 +1,83 @@
+{
+ "AVATARVIVO": {
+  "Boton": {
+   "usar": "Use as my video avatar (right-click: options)",
+   "volver": "Back to my normal camera",
+   "cargando": "Preparing the avatar... (click to cancel)"
+  },
+  "Ajuste": {
+   "activo": {
+    "Nombre": "Use the avatar in this browser",
+    "Ayuda": "Turn it on only on the GM's PC, where the avatar service runs. Adds the button to the token menu."
+   },
+   "puerto": {
+    "Nombre": "Service port",
+    "Ayuda": "Must match the service. Leave it at 47800 unless you changed it."
+   }
+  },
+  "Panel": {
+   "Titulo": "Live Avatar",
+   "Abrir": "Open panel",
+   "Ayuda": "Pair this browser with the service and see its status.",
+   "Habilitar": "First turn on \"Use the avatar in this browser\" and save the settings.",
+   "Vincular": "Pair with the service",
+   "Esperando": "Press P in the service window...",
+   "Reintentar": "Connect",
+   "Imagen": "Choose another image",
+   "Original": "Back to the actor portrait",
+   "Movimiento": "Movement",
+   "Cabeza": "Head",
+   "Boca": "Mouth and expressions",
+   "Calibrar": "Recalibrate",
+   "CalibrarAyuda": "Look straight at the camera with your mouth closed for a second."
+  },
+  "Situacion": {
+   "apagado": "Not connected to the avatar service yet. Click to connect; if Chrome asks, choose Allow.",
+   "conectando": "Connecting to the avatar service... If Chrome asks, choose Allow.",
+   "conectado": "Connected to the service",
+   "sin-servicio": "The Live Avatar program is not open on this PC. Open it; it connects by itself. If you don't have it, install it first.",
+   "sin-respuesta": "Chrome still needs permission to talk to this PC. Click again and choose Allow.",
+   "clave": "The service does not recognize this browser. Pair it again.",
+   "permiso": "This browser is not paired with the service yet.",
+   "bloqueado": "Chrome is blocking access to this PC. Click the icon to the left of the address and allow access to apps on the device.",
+   "version": "The module and the service are different versions."
+  },
+  "Estado": {
+   "normal": "Normal camera",
+   "elegirCamara": "Choose your camera in the service window.",
+   "sinCamara": "The service cannot open the webcam. Is another program using it?",
+   "sinVirtual": "OBS Virtual Camera is not available. Install OBS Studio or, if you already have it, stop its virtual camera.",
+   "sinCara": "I can't see your face",
+   "calibrando": "calibrating, look straight ahead"
+  },
+  "Aviso": {
+   "corte": "The avatar service was closed. It reconnects by itself when you open it.",
+   "otraImagen": "{nombre}: the first image did not work, so I used the next one available.",
+   "aprobar": "In the avatar window, check that the address is your own Foundry and press P.",
+   "vinculado": "Done, this browser is paired."
+  },
+  "Error": {
+   "clave": "The avatar service does not recognize this browser. Open the panel and pair it again.",
+   "vincularCerrado": "The service is closed, so pairing was not possible. Open the Live Avatar program, wait for the window with your camera and click Pair again.",
+   "sinAprobar": "The request was not approved in the service window.",
+   "sin_cara": "{nombre}: no face found in its images. Your video was left as it was. Right-click the button to choose another one.",
+   "sin_cara_descarga": "{nombre}: the portrait is on another site that does not allow using it, and the other image has no face. Right-click the button to choose an image from your server.",
+   "sin_imagen": "{nombre}: has no usable image.",
+   "descarga": "{nombre}: could not read the image; it is on another site that does not allow it, or it no longer exists. Right-click the button to choose another one.",
+   "imagen_formato": "{nombre}: that image format does not work. Use PNG, JPG or WebP.",
+   "imagen_grande": "{nombre}: the image is too large.",
+   "imagen_chica": "{nombre}: the image is too small.",
+   "desconectado": "The connection to the avatar service was lost.",
+   "demora": "{nombre}: the service took too long to answer.",
+   "interno": "{nombre}: the service could not prepare the avatar.",
+   "ninguno": "You have not used an avatar yet. Choose one with the masks button on a token.",
+   "actor_borrado": "{nombre}: that character no longer exists in this world. Choose another one from a token."
+  },
+  "Control": {
+   "mostrar": "Show avatar: {nombre}",
+   "volver": "Back to my camera (now: {nombre})",
+   "ninguno": "Avatar: first choose a character from its token",
+   "cargando": "Preparing the avatar... (click to cancel)"
+  }
+ }
+}

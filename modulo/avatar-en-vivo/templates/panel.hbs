@@ -1,0 +1,39 @@
+<section class="standard-form">
+  {{#unless habilitado}}<p class="notification warning">{{localize "AVATARVIVO.Panel.Habilitar"}}</p>{{else}}
+  <p class="situacion {{#if conectado}}bien{{/if}}"><i class="fa-solid {{#if conectado}}fa-circle-check{{else}}fa-circle-exclamation{{/if}}" inert></i> {{situacion}}</p>
+  {{#if conectado}}<p class="estado-linea">{{linea}}</p>{{/if}}
+  {{#if vincular}}
+  <button type="button" data-action="vincular" {{disabled vinculando}}><i class="fa-solid {{#if vinculando}}fa-spinner fa-spin{{else}}fa-link{{/if}}" inert></i> {{localize (ifThen vinculando "AVATARVIVO.Panel.Esperando" "AVATARVIVO.Panel.Vincular")}}</button>
+  {{else}}{{#unless conectado}}
+  <button type="button" data-action="reintentar"><i class="fa-solid fa-rotate" inert></i> {{localize "AVATARVIVO.Panel.Reintentar"}}</button>
+  {{/unless}}{{/if}}
+
+  {{#if token}}
+  <fieldset>
+    <legend>{{nombre}}</legend>
+    <div class="fila">
+      {{#if imagen}}<img src="{{imagen}}" alt="">{{/if}}
+      <div class="botones">
+        {{#if conectado}}<button type="button" data-action="usar"><i class="fa-solid fa-masks-theater" inert></i> {{localize (ifThen esteActivo "AVATARVIVO.Boton.volver" "AVATARVIVO.Boton.usar")}}</button>{{/if}}
+        {{#if conActor}}<button type="button" data-action="imagen"><i class="fa-solid fa-image" inert></i> {{localize "AVATARVIVO.Panel.Imagen"}}</button>{{/if}}
+        {{#if elegida}}<button type="button" data-action="original"><i class="fa-solid fa-rotate-left" inert></i> {{localize "AVATARVIVO.Panel.Original"}}</button>{{/if}}
+      </div>
+    </div>
+  </fieldset>
+  {{/if}}
+
+  {{#if controles}}
+  <fieldset>
+    <legend>{{localize "AVATARVIVO.Panel.Movimiento"}}</legend>
+    <div class="form-group"><label>{{localize "AVATARVIVO.Panel.Cabeza"}}</label><div class="form-fields"><range-picker name="cabeza" value="{{cabeza}}" min="0" max="1.5" step="0.05"></range-picker></div></div>
+    <div class="form-group"><label>{{localize "AVATARVIVO.Panel.Boca"}}</label><div class="form-fields"><range-picker name="boca" value="{{boca}}" min="0" max="1.5" step="0.05"></range-picker></div></div>
+  </fieldset>
+  {{/if}}
+  {{#if activo}}
+  <div class="fila">
+    <button type="button" data-action="calibrar" data-tooltip="AVATARVIVO.Panel.CalibrarAyuda"><i class="fa-solid fa-crosshairs" inert></i> {{localize "AVATARVIVO.Panel.Calibrar"}}</button>
+    <button type="button" data-action="normal"><i class="fa-solid fa-video" inert></i> {{localize "AVATARVIVO.Boton.volver"}}</button>
+  </div>
+  {{/if}}
+  {{/unless}}
+</section>

@@ -1,0 +1,37 @@
+{
+  "id": "avatar-en-vivo",
+  "title": "Avatar en vivo / Live Avatar",
+  "description": "Botón en el menú de cada token para que el DM aparezca en el video con la cara de ese personaje. Usa un servicio local en la PC del DM. / Token HUD button that turns the GM's webcam into that character, through a local service on the GM's PC.",
+  "version": "1.2.0",
+  "authors": [
+    {
+      "name": "Seba Guidobono"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/avatar.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/sebaguidobono/AvatarEnVivo",
+  "manifest": "https://github.com/sebaguidobono/AvatarEnVivo/releases/latest/download/module.json",
+  "download": "https://github.com/sebaguidobono/AvatarEnVivo/releases/download/v1.2.0/avatar-en-vivo.zip",
+  "license": "LICENSE"
+}

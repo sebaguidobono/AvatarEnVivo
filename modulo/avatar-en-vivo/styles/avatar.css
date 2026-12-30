@@ -1,0 +1,11 @@
+#token-hud .avatar-vivo.active { color: #ffd27a; border-color: #ffb93b; box-shadow: 0 0 10px #ffb93b; }
+#token-hud .avatar-vivo.sin-servicio { opacity: 0.55; }
+.avatar-vivo-panel .situacion { margin: 0; }
+.avatar-vivo-panel .situacion i { color: #e0a030; }
+.avatar-vivo-panel .situacion.bien i { color: #4caf6a; }
+.avatar-vivo-panel .estado-linea { margin: 0; min-height: 1.4em; }
+.avatar-vivo-panel .fila { display: flex; gap: 0.5rem; }
+.avatar-vivo-panel .fila img { width: 96px; height: 96px; object-fit: cover; object-position: top; border-radius: 4px; }
+.avatar-vivo-panel .botones { flex: 1; display: flex; flex-direction: column; gap: 0.35rem; }
+#scene-controls button.tool.avatar-vivo-cargando { animation: avatar-vivo-pulso 0.9s ease-in-out infinite alternate; }
+@keyframes avatar-vivo-pulso { from { opacity: 1; } to { opacity: 0.4; } }

@@ -1,0 +1,16 @@
+dist/
+descargas/
+entorno/
+investigacion/
+datos/
+modelos/
+__pycache__/
+*.log
+*.exe
+*.zip
+*.onnx
+*.trt
+*.npz
+config.json
+registro*.txt
+.env
